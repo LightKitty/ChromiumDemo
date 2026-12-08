@@ -33,7 +33,7 @@ namespace ChromiumDemo
             chromeBrowserFrameLoadEndCallBack = new ChromeBrowserFrameLoadEndCallBack(chromeBrowserFrameLoadEndEvent);
 
             // Start the browser after initialize global component
-            InitializeChromium("https://cn.bing.com/");
+            InitializeChromium("https://html5test.com/");
         }
 
         public void InitializeChromium(string url)
